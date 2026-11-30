@@ -1,0 +1,37 @@
+:root{--bg:#0a1220;--bg2:#101b30;--card:#131f36;--rand:#22324f;--text:#eaf0fb;--leise:#9db0cf;--akzent:#f26b1c;--akzent2:#ff8a3d}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:var(--akzent2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--rand);background:var(--bg2)}
+.kopf{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.marke{font:700 20px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.28em;color:var(--text)}
+.marke::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--akzent);margin-right:12px}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--leise)}nav a.aktiv,nav a:hover{color:var(--text);text-decoration:none}
+.sprache{border:1px solid var(--rand);background:transparent;color:var(--leise);border-radius:999px;padding:4px 12px;font:600 13px/1.4 inherit;cursor:pointer}
+.sprache:hover{color:var(--text);border-color:var(--leise)}
+main{padding:44px 0 64px}
+h1{font-size:34px;line-height:1.2;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:21px;margin:34px 0 8px}
+.lead{font-size:20px;color:var(--leise);max-width:640px;margin:0 0 28px}
+.hero{padding:30px 0 10px}
+.hero h1{font-size:44px}
+.knopf{display:inline-block;background:var(--akzent);color:#fff;font-weight:600;padding:13px 22px;border-radius:12px}
+.knopf.aus{background:transparent;border:1px solid var(--rand);color:var(--leise)}
+.raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:30px 0}
+.karte{background:var(--card);border:1px solid var(--rand);border-radius:16px;padding:20px}
+.karte h3{margin:0 0 6px;font-size:18px}.karte p{margin:0;color:var(--leise);font-size:16px}
+.bald{margin-top:36px}
+.bald ul{padding-left:20px;color:var(--leise)}
+.stand{color:var(--leise);font-size:15px;margin-top:30px}
+hr{border:0;border-top:1px solid var(--rand);margin:34px 0}
+ul{padding-left:22px}
+footer{border-top:1px solid var(--rand);padding:26px 0;color:var(--leise);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+body [lang=en]{display:none}
+html[data-lang=en] body [lang=de]{display:none}
+html[data-lang=en] body [lang=en]{display:block}
+html[data-lang=en] body span[lang=en]{display:inline}
+@media (max-width:600px){.hero h1{font-size:34px}h1{font-size:28px}}
