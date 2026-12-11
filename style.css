@@ -35,3 +35,23 @@ html[data-lang=en] body [lang=de]{display:none}
 html[data-lang=en] body [lang=en]{display:block}
 html[data-lang=en] body span[lang=en]{display:inline}
 @media (max-width:600px){.hero h1{font-size:34px}h1{font-size:28px}}
+/* Ergänzungen Dezember 2026 */
+.marke img{width:32px;height:32px;border-radius:8px;margin-right:12px;vertical-align:middle}
+.marke:has(img)::before{display:none}
+.sd-hero{padding-top:6px}
+.app-icon{display:block;width:112px;height:112px;border-radius:26px;margin:0 0 20px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.preis{margin:-8px 0 22px;color:var(--leise);font-size:16px}.preis b{color:var(--text)}
+.knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.screens{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:34px -22px 10px;padding:4px 22px 14px;scrollbar-width:thin}
+.screens img{flex:none;height:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.screens.iphone img{width:230px}
+.screens.mac img{width:min(640px,86vw);border-radius:12px}
+.klein-lead{font-size:18px}
+.v11{margin:40px 0 0;border-color:var(--akzent)}
+.v11 h2{margin:4px 0 10px}
+.v11-kicker{margin:0;color:var(--akzent2)!important;font-weight:700;font-size:14px!important;letter-spacing:.04em}
+.v11 ul{margin:0;padding-left:20px;color:var(--leise)}
+.v11 li{margin:4px 0}
+.hinweis11{display:inline-block;font-size:12px;font-weight:700;color:var(--akzent2);border:1px solid var(--rand);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+footer a{color:var(--leise)}
+@media (max-width:600px){.screens.iphone img{width:200px}.app-icon{width:92px;height:92px;border-radius:22px}}

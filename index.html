@@ -2,6 +2,8 @@
 <html lang="de" data-lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Spotdeck – Das Logbuch für Planespotter</title>
 <meta name="description" content="Spotdeck – das Logbuch für Planespotter. / The logbook for plane spotters.">
+<link rel="icon" href="assets/favicon-32.png" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:image" content="https://spotdeck.de/assets/icon-512.png">
 <link rel="stylesheet" href="style.css"><script>
 (function(){var d=document.documentElement,k="spotdeck-lang",l=null;
 try{l=localStorage.getItem(k)}catch(e){}
@@ -11,29 +13,63 @@ set(l);
 document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("sprache");set(d.getAttribute("data-lang")||l);if(b)b.addEventListener("click",function(){set(d.getAttribute("data-lang")==="de"?"en":"de")})});
 })();
 </script></head><body>
-<header><div class="wrap kopf"><a class="marke" href="index.html">SPOTDECK</a>
+<header><div class="wrap kopf"><a class="marke" href="index.html"><img src="assets/icon-96.png" alt="" width="32" height="32">SPOTDECK</a>
 <nav><a href="index.html" class=aktiv><span lang="de">Start</span><span lang="en">Home</span></a><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a><a href="support.html"><span lang="de">Support</span><span lang="en">Support</span></a><a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a><button class="sprache" id="sprache" type="button" aria-label="Sprache / Language">EN</button></nav></div></header>
 <main><div class="wrap">
-<div lang="de"><div class="hero"><h1>Dein Logbuch<br>für Planespotter.</h1>
-<p class="lead">Trage jede Sichtung ein – mit Foto, Kennzeichen, Typ, Airline, Flughafen und Spotting-Punkt. Mach daraus Share-Karten für Instagram und Facebook.</p>
-<a class="knopf" href="https://apps.apple.com/app/id6842596696">Laden im App Store</a></div>
+<div lang="de"><section class="hero sd-hero"><img class="app-icon" src="assets/icon-512.png" alt="Spotdeck App-Icon" width="112" height="112">
+<h1>Dein Logbuch<br>für Planespotter.</h1>
+<p class="lead">Trage jede Sichtung ein – mit Foto, Kennzeichen, Typ, Airline, Flughafen und Spotting-Punkt. Mach daraus Share-Karten für Instagram und Facebook. Auf iPhone, iPad und Mac.</p>
+<p class="preis"><b>2,99 € einmalig</b> · kein Abo · keine Werbung · ein Kauf für iPhone, iPad und Mac</p>
+<p class="knoepfe"><a class="knopf" href="https://apps.apple.com/app/id6842596696">Jetzt im App Store laden</a> <a class="knopf aus" href="support.html">Support &amp; Community</a></p></section>
+<div class="screens iphone"><img src="assets/screens/de-iphone-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="600" height="1304" loading="lazy"><img src="assets/screens/de-iphone-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="600" height="1304" loading="lazy"><img src="assets/screens/de-iphone-3-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="600" height="1304" loading="lazy"><img src="assets/screens/de-iphone-4-wetter.jpg" alt="Spotdeck – Wetter" width="600" height="1304" loading="lazy"><img src="assets/screens/de-iphone-5-pistenkompass.jpg" alt="Spotdeck – Pistenkompass" width="600" height="1304" loading="lazy"><img src="assets/screens/de-iphone-6-sammlungen.jpg" alt="Spotdeck – Sammlungen" width="600" height="1304" loading="lazy"></div>
+<h2>Was Spotdeck kann</h2>
 <div class="raster">
-<div class="karte"><h3>Logbuch</h3><p>Fotos, Modell, MSN, Spotting-Punkt und Datum aus den Foto-Daten. Alles bleibt bei dir, auf Wunsch abgeglichen über deine eigene iCloud.</p></div>
-<div class="karte"><h3>Share-Karten</h3><p>Dein Foto in voller Größe, mit allen Flugzeugdaten. In 4:5, 9:16 und 1:1.</p></div>
-<div class="karte"><h3>Airport</h3><p>Aktuelles Wetter und der Pistenkompass zeigen, welche Bahn gerade günstig ist.</p></div>
-<div class="karte"><h3>Deine Daten</h3><p>Kein Konto, keine Werbung, kein Tracking. Mit Backup und CSV-Export.</p></div>
+<div class="karte"><h3>Logbuch</h3><p>Trag jede Sichtung mit Kennzeichen, Typ, Airline, Flughafen und Datum ein, mit mehreren Fotos pro Sichtung.</p></div>
+<div class="karte"><h3>Fotodaten</h3><p>Datum und Ort liest die App aus den Foto-Daten, den Flughafen erkennt sie auf Wunsch automatisch.</p></div>
+<div class="karte"><h3>Automatisch ausfüllen</h3><p>Gibst du ein Kennzeichen ein, sucht die App Typ und Airline heraus. Von Hand eintragen geht immer.</p></div>
+<div class="karte"><h3>Ansichten und Suche</h3><p>Neueste, Verzeichnis (Airline, Typ, Kennzeichen) und Galerie, dazu Suche im ganzen Logbuch.</p></div>
+<div class="karte"><h3>Bilder aus Videos</h3><p>Übernimm einzelne Bilder aus einem Video als Fotos.</p></div>
+<div class="karte"><h3>Spotting-Orte</h3><p>Speichere deine besten Spots, bewerte sie, navigiere hin und teile sie.</p></div>
+<div class="karte"><h3>Airport-Info</h3><p>Wetter als METAR in Text und Grafik, Lieblings-Flughäfen und Pistenkompass mit Wind (iPhone und iPad).</p></div>
+<div class="karte"><h3>Share-Karten</h3><p>Mach aus deinem Foto eine Karte mit Flugzeugdaten für Instagram, Facebook und Co. – in 4:5, 9:16 und 1:1. Notiere, wo du sie gepostet hast.</p></div>
+<div class="karte"><h3>Mac-App</h3><p>Eigene Mac-App mit Bildbibliothek auf Festplatte oder NAS, sortiert nach Airline, Typ und Kennzeichen, mit RAW-Ordner pro Sichtung.</p></div>
+<div class="karte"><h3>Deine Daten</h3><p>Kein Konto, keine Werbung, kein Tracking. Backup, Wiederherstellen und CSV-Export.</p></div>
+<div class="karte"><h3>Sprache und Design</h3><p>Deutsch und Englisch, dunkles Cockpit-Design – hell oder dunkel wählbar.</p></div>
 </div>
+<h2>Auch als Mac-App</h2>
+<p class="lead klein-lead">Dein Logbuch am großen Bildschirm – mit Bildbibliothek auf Festplatte oder NAS, Ordnern nach Airline, Typ und Kennzeichen und einem RAW-Ordner pro Sichtung. Ein Kauf gilt für alle Geräte.</p>
+<div class="screens mac"><img src="assets/screens/de-mac-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-3-neuesichtung.jpg" alt="Spotdeck – Neue Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-4-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-5-galerie.jpg" alt="Spotdeck – Galerie" width="1400" height="875" loading="lazy"></div>
+<div class="karte v11"><p class="v11-kicker">Version 1.1 · wartet auf die Freigabe durch Apple</p>
+<h2>Bald neu in Spotdeck</h2>
+<ul><li>Jahresrückblick als Story – teilbar als Bild oder Reel mit Musik</li><li>Flugroute pro Sichtung und Routen-Weltkarte</li><li>Dashboard anpassen: Bausteine ein- und ausblenden, verschieben, Größe ändern</li><li>Checklisten und eigene Flottenziele</li><li>Special Livery pro Foto und Sortieren nach Datum, Kennzeichen, Airline, Typ oder Ort</li><li>iCloud-Sync zwischen iPhone, iPad und Mac (optional, über deine eigene iCloud)</li><li>Papierkorb (30 Tage) und automatische Backups</li><li>Mac: Original-Fotos vom iPhone, Import-Ordner, RAW pro Foto, Drag & Drop</li></ul></div>
 <div class="bald"><h2>Das kommt noch</h2><ul><li>Live-Karte mit Favoriten, Checklisten und Benachrichtigungen</li><li>Statistik</li><li>Community</li></ul></div></div>
-<div lang="en"><div class="hero"><h1>Your logbook<br>for plane spotters.</h1>
-<p class="lead">Log every sighting – with photo, registration, type, airline, airport and spotting spot. Turn it into share cards for Instagram and Facebook.</p>
-<a class="knopf" href="https://apps.apple.com/app/id6842596696">Download on the App Store</a></div>
+<div lang="en"><section class="hero sd-hero"><img class="app-icon" src="assets/icon-512.png" alt="Spotdeck App-Icon" width="112" height="112">
+<h1>Your logbook<br>for plane spotters.</h1>
+<p class="lead">Log every sighting – with photo, registration, type, airline, airport and spotting spot. Turn it into share cards for Instagram and Facebook. On iPhone, iPad and Mac.</p>
+<p class="preis"><b>€2.99 one-time</b> · no subscription · no ads · one purchase for iPhone, iPad and Mac</p>
+<p class="knoepfe"><a class="knopf" href="https://apps.apple.com/app/id6842596696">Download on the App Store</a> <a class="knopf aus" href="support.html">Support &amp; community</a></p></section>
+<div class="screens iphone"><img src="assets/screens/en-iphone-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="600" height="1304" loading="lazy"><img src="assets/screens/en-iphone-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="600" height="1304" loading="lazy"><img src="assets/screens/en-iphone-3-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="600" height="1304" loading="lazy"><img src="assets/screens/en-iphone-4-wetter.jpg" alt="Spotdeck – Wetter" width="600" height="1304" loading="lazy"><img src="assets/screens/en-iphone-5-pistenkompass.jpg" alt="Spotdeck – Pistenkompass" width="600" height="1304" loading="lazy"><img src="assets/screens/en-iphone-6-sammlungen.jpg" alt="Spotdeck – Sammlungen" width="600" height="1304" loading="lazy"></div>
+<h2>What Spotdeck does</h2>
 <div class="raster">
-<div class="karte"><h3>Logbook</h3><p>Photos, model, MSN, spotting spot and the date from the photo data. Everything stays with you, optionally synced through your own iCloud.</p></div>
-<div class="karte"><h3>Share cards</h3><p>Your photo at full size, with all aircraft details. In 4:5, 9:16 and 1:1.</p></div>
-<div class="karte"><h3>Airport</h3><p>Current weather and the runway compass show which runway is favourable right now.</p></div>
-<div class="karte"><h3>Your data</h3><p>No account, no ads, no tracking. With backup and CSV export.</p></div>
+<div class="karte"><h3>Logbook</h3><p>Log every sighting with registration, type, airline, airport and date, with several photos per sighting.</p></div>
+<div class="karte"><h3>Photo data</h3><p>The app reads date and location from your photo data and can detect the airport automatically.</p></div>
+<div class="karte"><h3>Auto-fill</h3><p>Enter a registration and the app looks up type and airline. You can always type it in by hand.</p></div>
+<div class="karte"><h3>Views and search</h3><p>Latest, directory (airline, type, registration) and gallery, plus search across your whole logbook.</p></div>
+<div class="karte"><h3>Frames from videos</h3><p>Pick single frames from a video as photos.</p></div>
+<div class="karte"><h3>Spotting places</h3><p>Save your best spots, rate them, navigate there and share them.</p></div>
+<div class="karte"><h3>Airport info</h3><p>Weather as METAR in text and graphic, favourite airports and a runway compass with wind (iPhone and iPad).</p></div>
+<div class="karte"><h3>Share cards</h3><p>Turn a photo into a card with the aircraft data for Instagram, Facebook and more – in 4:5, 9:16 and 1:1. Note where you posted it.</p></div>
+<div class="karte"><h3>Mac app</h3><p>Native Mac app with a photo library on a drive or NAS, sorted by airline, type and registration, with a RAW folder per sighting.</p></div>
+<div class="karte"><h3>Your data</h3><p>No account, no ads, no tracking. Backup, restore and CSV export.</p></div>
+<div class="karte"><h3>Language and design</h3><p>German and English, dark cockpit design – light or dark selectable.</p></div>
 </div>
+<h2>Also as a Mac app</h2>
+<p class="lead klein-lead">Your logbook on the big screen – with a photo library on a drive or NAS, folders by airline, type and registration and a RAW folder per sighting. One purchase covers all devices.</p>
+<div class="screens mac"><img src="assets/screens/en-mac-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-3-neuesichtung.jpg" alt="Spotdeck – Neue Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-4-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-5-galerie.jpg" alt="Spotdeck – Galerie" width="1400" height="875" loading="lazy"></div>
+<div class="karte v11"><p class="v11-kicker">Version 1.1 · awaiting Apple's approval</p>
+<h2>Coming soon to Spotdeck</h2>
+<ul><li>Year in review as a story – shareable as an image or a reel with music</li><li>Flight route per sighting and a world map of all routes</li><li>Customisable dashboard: show, hide, move and resize blocks</li><li>Checklists and your own fleet goals</li><li>Special livery per photo and sorting by date, registration, airline, type or place</li><li>iCloud sync between iPhone, iPad and Mac (optional, through your own iCloud)</li><li>Trash (30 days) and automatic backups</li><li>Mac: original photos from the iPhone, import folder, RAW per photo, drag and drop</li></ul></div>
 <div class="bald"><h2>Coming soon</h2><ul><li>Live map with favorites, checklists and notifications</li><li>Statistics</li><li>Community</li></ul></div></div>
 </div></main>
-<footer><div class="wrap"><span>© 2026 GaijinMedia</span><span><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a> · <a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 GaijinMedia · <span lang="de">Ein Projekt von</span><span lang="en">A project by</span> <a href="https://gaijinmedia.de">gaijinmedia.de</a></span><span><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a> · <a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></span></div></footer>
 </body></html>
