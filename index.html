@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded",function(){var b=document.getElemen
 <div class="raster">
 <div class="karte"><h3>Logbuch</h3><p>Trag jede Sichtung mit Kennzeichen, Typ, Airline, Flughafen und Datum ein, mit mehreren Fotos pro Sichtung.</p></div>
 <div class="karte"><h3>Fotodaten</h3><p>Datum und Ort liest die App aus den Foto-Daten, den Flughafen erkennt sie auf Wunsch automatisch.</p></div>
-<div class="karte"><h3>Automatisch ausfüllen</h3><p>Gibst du ein Kennzeichen ein, sucht die App Typ und Airline heraus. Von Hand eintragen geht immer.</p></div>
+<div class="karte"><h3>Automatisch ausfüllen</h3><p>Gibst du ein Kennzeichen ein, ergänzt die App Typ, Airline und Special Livery aus der Spotdeck-Flugzeugdatenbank, wenn das Flugzeug dort steht. Sonst trägst du sie von Hand ein – und kannst das Flugzeug der Datenbank melden.</p></div>
 <div class="karte"><h3>Ansichten und Suche</h3><p>Neueste, Verzeichnis (Airline, Typ, Kennzeichen) und Galerie, dazu Suche im ganzen Logbuch.</p></div>
 <div class="karte"><h3>Bilder aus Videos</h3><p>Übernimm einzelne Bilder aus einem Video als Fotos.</p></div>
 <div class="karte"><h3>Spotting-Orte</h3><p>Speichere deine besten Spots, bewerte sie, navigiere hin und teile sie.</p></div>
@@ -39,9 +39,9 @@ document.addEventListener("DOMContentLoaded",function(){var b=document.getElemen
 <h2>Auch als Mac-App</h2>
 <p class="lead klein-lead">Dein Logbuch am großen Bildschirm – mit Bildbibliothek auf Festplatte oder NAS, Ordnern nach Airline, Typ und Kennzeichen und einem RAW-Ordner pro Sichtung. Ein Kauf gilt für alle Geräte.</p>
 <div class="screens mac"><img src="assets/screens/de-mac-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-3-neuesichtung.jpg" alt="Spotdeck – Neue Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-4-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="1400" height="875" loading="lazy"><img src="assets/screens/de-mac-5-galerie.jpg" alt="Spotdeck – Galerie" width="1400" height="875" loading="lazy"></div>
-<div class="karte v11"><p class="v11-kicker">Version 1.1 · jetzt im App Store</p>
-<h2>Neu in Version 1.1</h2>
-<ul><li>Jahresrückblick als Story – teilbar als Bild oder Reel mit Musik</li><li>Flugroute pro Sichtung und Routen-Weltkarte</li><li>Dashboard anpassen: Bausteine ein- und ausblenden, verschieben, Größe ändern</li><li>Checklisten und eigene Flottenziele</li><li>Special Livery pro Foto und Sortieren nach Datum, Kennzeichen, Airline, Typ oder Ort</li><li>iCloud-Sync zwischen iPhone, iPad und Mac (optional, über deine eigene iCloud)</li><li>Papierkorb (30 Tage) und automatische Backups</li><li>Mac: Original-Fotos vom iPhone, Import-Ordner, RAW pro Foto, Drag & Drop</li></ul></div>
+<div class="karte v11"><p class="v11-kicker">Version 1.2 · jetzt im App Store</p>
+<h2>Neu in Version 1.2</h2>
+<ul><li>Routen-Weltkarte: Filter nach Jahr, Airline und Typ, neue Kennzahl „Länder“, Karte als Bild teilen</li><li>Flugroute pro Sichtung: Abflug und Ziel mit Bogen auf der Weltkarte und Entfernung</li><li>Dashboard anpassen: Bausteine ein- und ausblenden, verschieben und in der Größe ändern</li><li>Checkliste: Abhaken legt sofort eine Sichtung an, Foto und Details ergänzt du später</li><li>Spotdeck-Flugzeugdatenbank: fehlende Angaben und Special Livery aus der Datenbank, unbekannte Flugzeuge meldest du freiwillig</li><li>Special Livery bei der Sichtung eintragen und mit der Community teilen</li><li>Mac: RAW-Verwaltung findet das passende RAW zu deinen Fotos und kopiert das unveränderte Original in die Bibliothek</li></ul></div>
 <div class="bald"><h2>Das kommt noch</h2><ul><li>Live-Karte mit Favoriten, Checklisten und Benachrichtigungen</li><li>Statistik</li><li>Community</li></ul></div></div>
 <div lang="en"><section class="hero sd-hero"><img class="app-icon" src="assets/icon-512.png" alt="Spotdeck App-Icon" width="112" height="112">
 <h1>Your logbook<br>for plane spotters.</h1>
@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded",function(){var b=document.getElemen
 <div class="raster">
 <div class="karte"><h3>Logbook</h3><p>Log every sighting with registration, type, airline, airport and date, with several photos per sighting.</p></div>
 <div class="karte"><h3>Photo data</h3><p>The app reads date and location from your photo data and can detect the airport automatically.</p></div>
-<div class="karte"><h3>Auto-fill</h3><p>Enter a registration and the app looks up type and airline. You can always type it in by hand.</p></div>
+<div class="karte"><h3>Auto-fill</h3><p>Enter a registration and the app fills in type, airline and special livery from the Spotdeck aircraft database if the aircraft is listed there. Otherwise you enter them by hand – and can report the aircraft to the database.</p></div>
 <div class="karte"><h3>Views and search</h3><p>Latest, directory (airline, type, registration) and gallery, plus search across your whole logbook.</p></div>
 <div class="karte"><h3>Frames from videos</h3><p>Pick single frames from a video as photos.</p></div>
 <div class="karte"><h3>Spotting places</h3><p>Save your best spots, rate them, navigate there and share them.</p></div>
@@ -66,9 +66,9 @@ document.addEventListener("DOMContentLoaded",function(){var b=document.getElemen
 <h2>Also as a Mac app</h2>
 <p class="lead klein-lead">Your logbook on the big screen – with a photo library on a drive or NAS, folders by airline, type and registration and a RAW folder per sighting. One purchase covers all devices.</p>
 <div class="screens mac"><img src="assets/screens/en-mac-1-logbuch.jpg" alt="Spotdeck – Logbuch" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-2-sichtung.jpg" alt="Spotdeck – Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-3-neuesichtung.jpg" alt="Spotdeck – Neue Sichtung" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-4-sharekarte.jpg" alt="Spotdeck – Share-Karte" width="1400" height="875" loading="lazy"><img src="assets/screens/en-mac-5-galerie.jpg" alt="Spotdeck – Galerie" width="1400" height="875" loading="lazy"></div>
-<div class="karte v11"><p class="v11-kicker">Version 1.1 · now on the App Store</p>
-<h2>New in version 1.1</h2>
-<ul><li>Year in review as a story – shareable as an image or a reel with music</li><li>Flight route per sighting and a world map of all routes</li><li>Customisable dashboard: show, hide, move and resize blocks</li><li>Checklists and your own fleet goals</li><li>Special livery per photo and sorting by date, registration, airline, type or place</li><li>iCloud sync between iPhone, iPad and Mac (optional, through your own iCloud)</li><li>Trash (30 days) and automatic backups</li><li>Mac: original photos from the iPhone, import folder, RAW per photo, drag and drop</li></ul></div>
+<div class="karte v11"><p class="v11-kicker">Version 1.2 · now on the App Store</p>
+<h2>New in version 1.2</h2>
+<ul><li>Routes world map: filter by year, airline and type, new “countries” figure, share the map as an image</li><li>Flight route per sighting: departure and destination with an arc on the world map and the distance</li><li>Customisable dashboard: show, hide, move and resize blocks</li><li>Checklist: ticking an aircraft creates a sighting right away, add photo and details later</li><li>Spotdeck aircraft database: missing details and special livery from the database, report unknown aircraft voluntarily</li><li>Enter the special livery with a sighting and share it with the community</li><li>Mac: RAW management finds the matching RAW for your photos and copies the unchanged original into the library</li></ul></div>
 <div class="bald"><h2>Coming soon</h2><ul><li>Live map with favorites, checklists and notifications</li><li>Statistics</li><li>Community</li></ul></div></div>
 </div></main>
 <footer><div class="wrap"><span>© 2026 GaijinMedia · <span lang="de">Ein Projekt von</span><span lang="en">A project by</span> <a href="https://gaijinmedia.de">gaijinmedia.de</a></span><span><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a> · <a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></span></div></footer>
