@@ -57,3 +57,4 @@ footer a{color:var(--leise)}
 @media (max-width:600px){.screens.iphone img{width:200px}.app-icon{width:92px;height:92px;border-radius:22px}}
 .unterstuetzen{margin:24px 0 0;text-align:center}.unterstuetzen h2{margin:4px 0 8px}
 .unterstuetzen .klein{font-size:14px;color:var(--leise)}
+.unterstuetzen .knoepfe{justify-content:center;text-align:center}
